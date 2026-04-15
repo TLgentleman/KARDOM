@@ -102,6 +102,72 @@ class NavigationManager {
         });
     }
 }
+// DODAJ TE DWIE KLASY na samym końcu pliku, ale PRZED funkcją document.addEventListener('DOMContentLoaded'...)
+
+// 4. Moduł Menu Mobilnego
+class MobileMenu {
+    constructor() {
+        this.hamburger = document.querySelector('.hamburger');
+        this.navLinks = document.querySelector('.nav-links');
+        this.links = document.querySelectorAll('.nav-links li a');
+        this.init();
+    }
+
+    init() {
+        if (!this.hamburger) return;
+        
+        // Otwieranie/zamykanie menu
+        this.hamburger.addEventListener('click', () => {
+            this.toggleMenu();
+        });
+
+        // Zamykanie menu po kliknięciu w link na telefonie
+        this.links.forEach(link => {
+            link.addEventListener('click', () => {
+                if (this.navLinks.classList.contains('active')) {
+                    this.toggleMenu();
+                }
+            });
+        });
+    }
+
+    toggleMenu() {
+        this.hamburger.classList.toggle('active');
+        this.navLinks.classList.toggle('active');
+        const isExpanded = this.hamburger.classList.contains('active');
+        this.hamburger.setAttribute('aria-expanded', isExpanded);
+    }
+}
+
+// 5. Moduł RODO / Cookies
+class CookieManager {
+    constructor() {
+        this.banner = document.getElementById('cookie-banner');
+        this.acceptBtn = document.getElementById('accept-cookies');
+        this.init();
+    }
+
+    init() {
+        if (!this.banner) return;
+        
+        // Sprawdź czy użytkownik już zaakceptował w localStorage
+        if (!localStorage.getItem('kardom_cookies_accepted')) {
+            // Opóźnienie wyjazdu paska o 1 sekundę dla lepszego efektu
+            setTimeout(() => {
+                this.banner.classList.add('show');
+            }, 1000);
+        }
+
+        this.acceptBtn.addEventListener('click', () => {
+            localStorage.setItem('kardom_cookies_accepted', 'true');
+            this.banner.classList.remove('show');
+        });
+    }
+}
+
+
+// TERAZ ZNAJDŹ SWÓJ document.addEventListener('DOMContentLoaded', () => { ... })
+// I DODAJ W NIM INICJALIZACJĘ NOWYCH KLAS, tak żeby wyglądał ostatecznie tak:
 
 // Inicjalizacja całej aplikacji, gdy DOM jest w pełni gotowy
 document.addEventListener('DOMContentLoaded', () => {
@@ -109,6 +175,8 @@ document.addEventListener('DOMContentLoaded', () => {
     new NavigationManager();
     new ScrollReveal('.fade-in');
     new GallerySlider('slider-track', 'slider-prev', 'slider-next');
+    new MobileMenu();
+    new CookieManager();
     
-    console.log("%cKARDOM System Online. Optymalizacja pamięci: 100%.", "color: #38bdf8; font-weight: bold; font-size: 14px;");
+    console.log("%cKARDOM System Online. Optymalizacja pamięci: 100%, Błędy krytyczne usunięte.", "color: #38bdf8; font-weight: bold; font-size: 14px;");
 });

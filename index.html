@@ -6,12 +6,25 @@
     <title>Kardom | Elektryka, Automatyka i Teletechnika</title>
     <meta name="description" content="Profesjonalne usługi elektryczne, automatyka, monitoring, alarmy i sieci IT.">
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+    <meta property="og:title" content="Kardom | Elektryka, Automatyka i Teletechnika">
+    <meta property="og:description" content="Profesjonalne usługi elektryczne, automatyka, monitoring, alarmy i sieci IT.">
+    <meta property="og:image" content="https://placehold.co/1200x630/0f172a/38bdf8?text=KARDOM+Preview">
+    <meta property="og:url" content="https://twojadomena.pl">
+    <meta property="og:type" content="website">
 </head>
 <body>
 
-    <nav id="navbar">
+<nav id="navbar">
         <div class="nav-container">
             <div class="logo">KARDOM<span>.</span></div>
+
+            <button class="hamburger" aria-label="Otwórz menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
             <ul class="nav-links">
                 <li><a href="#hero">Start</a></li>
                 <li><a href="#about">O mnie</a></li>
@@ -25,7 +38,7 @@
     <header id="hero">
         <div class="hero-content fade-in">
             <h1>Zasilamy Twoje Bezpieczeństwo</h1>
-            <p>Ekspert w dziedzinie elektryki, automatyki, monitoringu i infrastruktury IT.</p>
+            <p>Ekspert w dziedzinie elektryki, automatyki, monitoringu i infrastruktury IT.</p> <!-- TU DAJ KOD -->
             <a href="#contact" class="btn-primary">Skontaktuj się ze mną</a>
         </div>
     </header>
@@ -99,8 +112,8 @@
                     <div class="slide"><img src="https://placehold.co/800x400/1e293b/64ffda?text=Szafa+RACK+IT" alt="Praca 3"></div>
                     <div class="slide"><img src="https://placehold.co/800x400/1e293b/64ffda?text=Automatyka+Bramy" alt="Praca 4"></div>
                 </div>
-                <button class="slider-btn prev" id="slider-prev">&#10094;</button>
-                <button class="slider-btn next" id="slider-next">&#10095;</button>
+                <button class="slider-btn prev" id="slider-prev" aria-label="Poprzednie zdjęcie">&#10094;</button>
+                <button class="slider-btn next" id="slider-next" aria-label="Następne zdjęcie">&#10095;</button>
             </div>
         </div>
     </section>
@@ -123,7 +136,10 @@
             </div>
         </div>
     </footer>
-
+    <div id="cookie-banner" class="cookie-banner">
+        <p>Ta strona korzysta z plików cookies w celach analitycznych i poprawnego działania. Kontynuując, akceptujesz naszą <a href="#contact">Politykę Prywatności</a>.</p>
+        <button id="accept-cookies" class="btn-primary" style="padding: 10px 20px; font-size: 0.9rem;">Akceptuję</button>
+    </div>
     <script src="script.js"></script>
 </body>
 </html>
