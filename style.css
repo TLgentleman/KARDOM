@@ -21,6 +21,11 @@ html {
     scroll-behavior: smooth; /* Płynne przewijanie do sekcji */
 }
 
+/* Stały pasek nawigacji nie zasłania tytułu sekcji po kliknięciu w link */
+header, section, footer {
+    scroll-margin-top: 80px;
+}
+
 body {
     color: var(--text-dark);
     line-height: 1.6;
@@ -128,6 +133,10 @@ body {
     justify-content: center;
     text-align: center;
     color: var(--text-light);
+}
+
+.hero-content {
+    padding: 0 20px;
 }
 
 .hero-content h1 {
@@ -257,6 +266,7 @@ body {
 
 .slide img {
     width: 100%;
+    aspect-ratio: 2 / 1; /* rezerwuje miejsce zanim zdjęcie się wczyta */
     display: block;
     object-fit: cover;
 }
@@ -345,7 +355,6 @@ footer {
 }
 
 /* Responsywność */
-/* ZAMIEŃ CAŁĄ istniejącą na samym dole sekcję @media (max-width: 768px) na poniższą: */
 /* =========================================
    RODO / Cookies - Elegancki, lewitujący Pop-up
    ========================================= */
@@ -400,7 +409,11 @@ footer {
     box-shadow: 0 4px 10px rgba(56, 189, 248, 0.2);
 }
 @media (max-width: 768px) {
-    .hero-content h1 { font-size: 2.5rem; }
+    .hero-content {
+    padding: 0 20px;
+}
+
+.hero-content h1 { font-size: 2.5rem; }
     .about-grid, .footer-content { grid-template-columns: 1fr; }
     
     /* Hamburger Menu Układ */
@@ -432,12 +445,14 @@ footer {
         flex-direction: column;
         justify-content: center;
         align-items: center;
-        transition: right 0.4s ease-in-out;
+        transition: right 0.4s ease-in-out, visibility 0.4s;
         box-shadow: -5px 0 15px rgba(0,0,0,0.5);
+        visibility: hidden; /* zamknięte menu nie łapie fokusu z klawiatury */
     }
     
     .nav-links.active {
         right: 0; /* Wysuwa się po kliknięciu */
+        visibility: visible;
     }
 
     /* Animacja X dla hamburgera */
@@ -465,4 +480,14 @@ footer {
     #accept-cookies {
         width: 100%; /* Na telefonie przycisk na całą szerokość */
     }
+}
+
+/* Ograniczenie animacji dla osób z wrażliwością na ruch */
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+    .fade-in { opacity: 1; transform: none; }
 }

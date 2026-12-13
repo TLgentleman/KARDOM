@@ -22,12 +22,11 @@ class GallerySlider {
         this.prevBtn.addEventListener('click', () => this.move(-1));
         this.nextBtn.addEventListener('click', () => this.move(1));
 
-        // Opcjonalnie: auto-play wyłączany po interakcji uzytkownika
+        // Auto-play wyłączany po każdej interakcji (mysz, dotyk, klawiatura) i przy ograniczonym ruchu
+        if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
         this.autoPlayInterval = setInterval(() => this.move(1), 5000);
-        
-        [this.prevBtn, this.nextBtn].forEach(btn => {
-            btn.addEventListener('mouseenter', () => clearInterval(this.autoPlayInterval));
-        });
+        const stop = () => clearInterval(this.autoPlayInterval);
+        ['mouseenter', 'pointerdown', 'focusin'].forEach(ev => this.track.parentElement.addEventListener(ev, stop));
     }
 
     move(direction) {
@@ -77,34 +76,7 @@ class ScrollReveal {
     }
 }
 
-// 3. Moduł Płynnego Nawigowania
-class NavigationManager {
-    constructor() {
-        this.links = document.querySelectorAll('a[href^="#"]');
-        this.init();
-    }
-
-    init() {
-        this.links.forEach(link => {
-            link.addEventListener('click', (e) => {
-                e.preventDefault();
-                const targetId = link.getAttribute('href');
-                const targetElement = document.querySelector(targetId);
-                
-                if (targetElement) {
-                    // Reaktywne zachowanie - płynne zjechanie do konkretnej sekcji (np. Kontakt w stopce)
-                    targetElement.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
-        });
-    }
-}
-// DODAJ TE DWIE KLASY na samym końcu pliku, ale PRZED funkcją document.addEventListener('DOMContentLoaded'...)
-
-// 4. Moduł Menu Mobilnego
+// 3. Moduł Menu Mobilnego
 class MobileMenu {
     constructor() {
         this.hamburger = document.querySelector('.hamburger');
@@ -139,7 +111,7 @@ class MobileMenu {
     }
 }
 
-// 5. Moduł RODO / Cookies
+// 4. Moduł RODO / Cookies
 class CookieManager {
     constructor() {
         this.banner = document.getElementById('cookie-banner');
@@ -166,13 +138,9 @@ class CookieManager {
 }
 
 
-// TERAZ ZNAJDŹ SWÓJ document.addEventListener('DOMContentLoaded', () => { ... })
-// I DODAJ W NIM INICJALIZACJĘ NOWYCH KLAS, tak żeby wyglądał ostatecznie tak:
-
 // Inicjalizacja całej aplikacji, gdy DOM jest w pełni gotowy
 document.addEventListener('DOMContentLoaded', () => {
     // Odpalamy moduły
-    new NavigationManager();
     new ScrollReveal('.fade-in');
     new GallerySlider('slider-track', 'slider-prev', 'slider-next');
     new MobileMenu();
