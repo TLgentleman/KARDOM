@@ -15,4 +15,4 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') toggleMenu(f
 // Pasek „Zadzwoń” na telefonie pojawia się dopiero, gdy przyciski z góry strony znikną z ekranu
 const callBar = document.querySelector('.call-bar');
 new IntersectionObserver(([e]) => callBar.classList.toggle('hidden', e.isIntersecting))
-    .observe(document.querySelector('.hero-actions'));
+    .observe(document.querySelector('#hero .actions'));
