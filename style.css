@@ -359,6 +359,9 @@ a:focus-visible, button:focus-visible {
 .cta-phone:hover, .cta-mail:hover { text-decoration: underline; }
 .cta-mail { color: var(--ink); font-weight: 600; }
 
+/* Podkreślenie niżej, żeby nie zlewało się z „_” w adresie e-mail */
+a[href^="mailto:"] { text-underline-offset: 0.3em; }
+
 footer { background: var(--ink); color: #9ca0aa; }
 
 .footer-bottom {
