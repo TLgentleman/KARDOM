@@ -460,3 +460,46 @@ footer { background: var(--ink); color: #9ca0aa; }
     html { scroll-behavior: auto; }
     *, *::before, *::after { transition-duration: 0.01ms !important; }
 }
+
+/* Sekcja dla przemysłu */
+.section-dark { background: var(--ink); color: #c9ccd3; }
+.section-dark h2 { color: #fff; }
+.section-dark .label { color: var(--yellow); }
+
+.industry {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 64px;
+}
+
+.industry .section-head { margin-bottom: 0; }
+.industry-text p { font-size: 1.12rem; margin-bottom: 24px; }
+
+.industry-list { list-style: none; margin-bottom: 32px; }
+
+.industry-list li {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+    color: #fff;
+    font-weight: 600;
+}
+
+.industry-list .i { color: var(--yellow); width: 1.4em; height: 1.4em; }
+
+.footer-bottom a { color: #fff; }
+
+@media (max-width: 860px) {
+    .industry { grid-template-columns: 1fr; gap: 32px; }
+}
+
+/* Polityka prywatności */
+.legal { padding-top: 120px; }
+.legal .container { max-width: 760px; }
+.legal h1 { font-size: clamp(2rem, 5vw, 2.8rem); margin-bottom: 8px; }
+.legal h2 { font-size: 1.3rem; margin: 36px 0 12px; }
+.legal p, .legal li { margin-bottom: 12px; }
+.legal ul { padding-left: 20px; }
+.legal a { color: var(--ink); }

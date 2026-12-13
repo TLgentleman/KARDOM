@@ -1,12 +1,13 @@
 # PHU KARDOM – elektryk, Dąbrowa Tarnowska
 
-> PHU KARDOM to firma elektryczna z Dąbrowy Tarnowskiej (województwo małopolskie), działająca od 2009 roku. Wykonuje instalacje elektryczne, oświetlenie, domofony i wideodomofony, monitoring CCTV, systemy alarmowe, automatykę bram i budynków, anteny satelitarne i DVB-T2 oraz sieci LAN – dla domów i firm. Działa w Dąbrowie Tarnowskiej i okolicach, realizuje też zlecenia w Krakowie i Warszawie.
+> PHU KARDOM to firma elektryczna z Dąbrowy Tarnowskiej (województwo małopolskie), działająca od 2009 roku. Wykonuje instalacje elektryczne, oświetlenie, domofony i wideodomofony, monitoring CCTV, systemy alarmowe, automatykę bram i budynków, anteny satelitarne i DVB-T2 oraz sieci LAN – dla domów i firm. Zajmuje się też automatyką przemysłową i robotyką w dużych zakładach produkcyjnych i firmach korporacyjnych, w Polsce i za granicą. Działa w Dąbrowie Tarnowskiej i okolicach, realizuje też zlecenia w Krakowie i Warszawie.
 
 ## Kontakt
 
 - Telefon: +48 607 443 898
 - E-mail: info_kardom@onet.pl
 - Strona: https://kardom.pl/
+- Firma: Przedsiębiorstwo Handlowo Usługowe KARDOM Jacek Król, ul. Szkolna 43B, 33-200 Dąbrowa Tarnowska, NIP 8711181170, REGON 120934557
 
 ## Usługi
 
@@ -15,7 +16,8 @@
 - [Domofony i wideodomofony](https://kardom.pl/#domofony): instalacja i serwis
 - [Monitoring CCTV](https://kardom.pl/#monitoring): kamery IP z podglądem online
 - [Systemy alarmowe](https://kardom.pl/#alarmy): systemy SSWiN
-- [Automatyka bram i budynków](https://kardom.pl/#automatyka): automatyka bram, inteligentne domy, sterowanie przemysłowe
+- [Automatyka bram i budynków](https://kardom.pl/#automatyka): automatyka bram, inteligentne domy, sterowanie w budynkach
+- [Automatyka przemysłowa i robotyka](https://kardom.pl/#przemysl): automatyka linii produkcyjnych, roboty przemysłowe, instalacje elektryczne maszyn, serwis – w Polsce i za granicą
 - [Anteny satelitarne i DVB-T2](https://kardom.pl/#anteny): montaż i ustawianie
 - [Sieci LAN i IT](https://kardom.pl/#sieci): okablowanie RJ45, szafy RACK, konfiguracja
 
@@ -24,3 +26,4 @@
 - Dąbrowa Tarnowska i okolice
 - Kraków
 - Warszawa
+- Automatyka przemysłowa: Polska i zagranica
