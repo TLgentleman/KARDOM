@@ -7,7 +7,7 @@
     <meta name="description" content="Elektryk w Dąbrowie Tarnowskiej od 2009 r. Tel. 607 443 898. Instalacje elektryczne, domofony, monitoring, alarmy, automatyka bram, anteny i sieci LAN.">
     <meta name="theme-color" content="#16181d">
     <link rel="canonical" href="https://kardom.pl/">
-    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="stylesheet" href="style.css?v=4">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' rx='4' fill='%23ffc400'/><path d='M13 3 5 14h6l-1 7 8-11h-6z' fill='%2316181d'/></svg>">
     <meta property="og:title" content="Elektryk Dąbrowa Tarnowska | PHU KARDOM">
     <meta property="og:description" content="Od 2009 r. Instalacje elektryczne, domofony, monitoring, alarmy, automatyka bram, anteny i sieci LAN. Tel. 607 443 898.">
@@ -41,7 +41,7 @@
                 {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Domofony i wideodomofony"}},
                 {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Monitoring CCTV"}},
                 {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Systemy alarmowe"}},
-                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Automatyka bram i inteligentny dom"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Automatyka bram i budynków"}},
                 {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Anteny satelitarne i DVB-T2"}},
                 {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Sieci LAN i infrastruktura IT"}}
             ]
@@ -51,7 +51,7 @@
 </head>
 <body>
     <!-- Ikony liniowe (jeden zestaw, używany przez <use>) -->
-    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <svg class="sprite" aria-hidden="true">
         <defs>
             <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
             <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></symbol>
@@ -70,7 +70,7 @@
         <div class="nav-container">
             <a href="#hero" class="logo"><span class="logo-mark"><svg class="i"><use href="#i-bolt"/></svg></span>KARDOM</a>
 
-            <button class="hamburger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="menu">
+            <button type="button" class="hamburger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="menu">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
@@ -81,7 +81,7 @@
                 <li><a href="#o-firmie">O firmie</a></li>
                 <li><a href="#obszar">Obszar działania</a></li>
                 <li><a href="#kontakt">Kontakt</a></li>
-                <li><a href="tel:+48607443898" class="btn btn-yellow btn-sm"><svg class="i"><use href="#i-phone"/></svg>607 443 898</a></li>
+                <li><a href="tel:+48607443898" class="btn btn-yellow btn-sm"><svg class="i"><use href="#i-phone"/></svg>607&nbsp;443&nbsp;898</a></li>
             </ul>
         </div>
     </nav>
@@ -89,16 +89,16 @@
     <header id="hero">
         <div class="container hero-grid">
             <div>
-                <p class="label">PHU KARDOM · Dąbrowa Tarnowska · od 2009 r.</p>
+                <p class="label">PHU KARDOM · Dąbrowa Tarnowska · od&nbsp;2009&nbsp;r.</p>
                 <h1>Elektryk w&nbsp;Dąbrowie Tarnowskiej</h1>
                 <p class="hero-lead">Instalacje elektryczne i oświetlenie, domofony, monitoring, alarmy, automatyka bram, anteny i sieci LAN. Dla domów i firm, od montażu po serwis.</p>
                 <div class="actions">
-                    <a href="tel:+48607443898" class="btn btn-yellow btn-lg"><svg class="i"><use href="#i-phone"/></svg>Zadzwoń: 607 443 898</a>
+                    <a href="tel:+48607443898" class="btn btn-yellow btn-lg"><svg class="i"><use href="#i-phone"/></svg>Zadzwoń: 607&nbsp;443&nbsp;898</a>
                     <a href="mailto:info_kardom@onet.pl" class="btn btn-ghost"><svg class="i"><use href="#i-mail"/></svg>Napisz e-mail</a>
                 </div>
             </div>
             <dl class="facts">
-                <div><dt>2009</dt><dd>na rynku od</dd></div>
+                <div><dt>2009</dt><dd>rok założenia firmy</dd></div>
                 <div><dt>8</dt><dd>specjalizacji w jednej firmie</dd></div>
                 <div><dt>24/7</dt><dd>wsparcie przy awariach</dd></div>
             </dl>
@@ -116,47 +116,47 @@
                     <article class="service" id="elektryka">
                         <svg class="service-icon"><use href="#i-bolt"/></svg>
                         <h3>Instalacje elektryczne</h3>
-                        <p>Nowe instalacje w domach i firmach, modernizacje, pomiary elektryczne i usuwanie awarii w Dąbrowie Tarnowskiej i okolicy.</p>
+                        <p>Kompleksowe instalacje elektryczne, modernizacje, pomiary i usuwanie awarii w Dąbrowie Tarnowskiej i okolicy.</p>
                     </article>
                     <article class="service" id="oswietlenie">
                         <svg class="service-icon"><use href="#i-bulb"/></svg>
                         <h3>Oświetlenie</h3>
-                        <p>Oświetlenie domów, firm i terenów zewnętrznych: lampy LED, oświetlenie ogrodowe, czujniki ruchu i sterowanie światłem.</p>
+                        <p>Montaż i modernizacja oświetlenia wewnętrznego i zewnętrznego w domach i firmach.</p>
                     </article>
                     <article class="service" id="domofony">
                         <svg class="service-icon"><use href="#i-intercom"/></svg>
                         <h3>Domofony i wideodomofony</h3>
-                        <p>Montaż, wymiana i serwis domofonów oraz cyfrowych wideodomofonów w domach jednorodzinnych i blokach.</p>
+                        <p>Instalacja i serwis domofonów oraz cyfrowych wideodomofonów.</p>
                     </article>
                     <article class="service" id="monitoring">
                         <svg class="service-icon"><use href="#i-camera"/></svg>
                         <h3>Monitoring CCTV</h3>
-                        <p>Kamery IP i systemy CCTV z podglądem na telefonie. Dobór kamer, montaż i konfiguracja.</p>
+                        <p>Systemy CCTV i kamery IP z podglądem online z każdego miejsca.</p>
                     </article>
                     <article class="service" id="alarmy">
                         <svg class="service-icon"><use href="#i-shield"/></svg>
                         <h3>Systemy alarmowe</h3>
-                        <p>Systemy alarmowe (SSWiN) chroniące dom i firmę przed włamaniem, z powiadomieniem na telefon.</p>
+                        <p>Nowoczesne systemy alarmowe (SSWiN) zabezpieczające Twoje mienie przed włamaniem.</p>
                     </article>
                     <article class="service" id="automatyka">
                         <svg class="service-icon"><use href="#i-gate"/></svg>
-                        <h3>Automatyka bram</h3>
-                        <p>Napędy do bram przesuwnych, skrzydłowych i garażowych, sterowanie z pilota lub telefonu, inteligentny dom.</p>
+                        <h3>Automatyka bram i budynków</h3>
+                        <p>Automatyka bram, inteligentne domy i sterowanie przemysłowe.</p>
                     </article>
                     <article class="service" id="anteny">
                         <svg class="service-icon"><use href="#i-dish"/></svg>
                         <h3>Anteny satelitarne i DVB-T2</h3>
-                        <p>Montaż, ustawianie i serwis anten satelitarnych oraz naziemnych DVB-T2. Instalacje zbiorcze w budynkach.</p>
+                        <p>Montaż i precyzyjne ustawianie anten satelitarnych oraz naziemnych DVB-T2.</p>
                     </article>
                     <article class="service" id="sieci">
                         <svg class="service-icon"><use href="#i-network"/></svg>
                         <h3>Sieci LAN i IT</h3>
-                        <p>Okablowanie strukturalne RJ45, szafy RACK, Wi-Fi oraz konfiguracja sprzętu sieciowego.</p>
+                        <p>Projektowanie i wykonanie sieci LAN: okablowanie RJ45, szafy RACK i konfiguracja.</p>
                     </article>
                     <a class="service service-call" href="tel:+48607443898">
                         <h3>Nie ma tu Twojej usługi?</h3>
                         <p>Zadzwoń i opisz, czego potrzebujesz.</p>
-                        <span class="service-call-phone"><svg class="i"><use href="#i-phone"/></svg>607 443 898</span>
+                        <span class="service-call-phone"><svg class="i"><use href="#i-phone"/></svg>607&nbsp;443&nbsp;898</span>
                     </a>
                 </div>
             </div>
@@ -189,7 +189,6 @@
             </div>
         </section>
 
-        <!-- Galeria: wgraj własne zdjęcia jako img/realizacja-1.jpg … -4.jpg i usuń atrybut hidden -->
         <section id="realizacje" class="section section-alt" hidden>
             <div class="container">
                 <div class="section-head">
@@ -225,18 +224,18 @@
         <div class="cta">
             <div class="container cta-inner">
                 <h2>Potrzebujesz elektryka w Dąbrowie Tarnowskiej?</h2>
-                <a href="tel:+48607443898" class="cta-phone"><svg class="i"><use href="#i-phone"/></svg>607 443 898</a>
+                <a href="tel:+48607443898" class="cta-phone"><svg class="i"><use href="#i-phone"/></svg>607&nbsp;443&nbsp;898</a>
                 <a href="mailto:info_kardom@onet.pl" class="cta-mail">info_kardom@onet.pl</a>
             </div>
         </div>
         <div class="container footer-bottom">
             <p><strong>PHU KARDOM</strong> · elektryka, automatyka, teletechnika · Dąbrowa Tarnowska · od 2009 r.</p>
-            <p>&copy; 2026 KARDOM. Wszelkie prawa zastrzeżone. Stworzone przez najlepszego syna-developera.</p>
+            <p>&copy; 2026 KARDOM. Wszelkie prawa zastrzeżone.</p>
         </div>
     </footer>
 
-    <a href="tel:+48607443898" class="call-bar hidden"><svg class="i"><use href="#i-phone"/></svg>Zadzwoń: 607 443 898</a>
+    <a href="tel:+48607443898" class="call-bar hidden"><svg class="i"><use href="#i-phone"/></svg>Zadzwoń: 607&nbsp;443&nbsp;898</a>
 
-    <script src="script.js?v=3"></script>
+    <script src="script.js?v=4"></script>
 </body>
 </html>

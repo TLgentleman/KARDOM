@@ -36,6 +36,8 @@ a:focus-visible, button:focus-visible {
     outline-offset: 3px;
 }
 
+.sprite { position: absolute; width: 0; height: 0; }
+
 .i {
     width: 1.15em;
     height: 1.15em;
@@ -205,7 +207,7 @@ a:focus-visible, button:focus-visible {
 /* Usługi */
 .services {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
     border-top: 1px solid var(--line);
     border-left: 1px solid var(--line);
 }
@@ -297,7 +299,7 @@ a:focus-visible, button:focus-visible {
 /* Galeria */
 .gallery {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
     gap: 20px;
 }
 

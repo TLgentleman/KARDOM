@@ -6,6 +6,7 @@ function toggleMenu(open) {
     hamburger.classList.toggle('active', open);
     navLinks.classList.toggle('active', open);
     hamburger.setAttribute('aria-expanded', open);
+    hamburger.setAttribute('aria-label', open ? 'Zamknij menu' : 'Otwórz menu');
 }
 
 hamburger.addEventListener('click', () => toggleMenu(!navLinks.classList.contains('active')));
