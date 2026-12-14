@@ -3,9 +3,9 @@
     --ink: #16181d;
     --text: #3a3f4a;
     --muted: #5b616d;
-    --line: #e2e1dc;
+    --line: #e2e4e8;
     --paper: #ffffff;
-    --paper-2: #f5f4f0;
+    --paper-2: #f3f4f6;
     --yellow: #ffc400;
     --yellow-hover: #ffd54a;
     --radius: 6px;
@@ -36,6 +36,9 @@ a:focus-visible, button:focus-visible {
     outline-offset: 3px;
 }
 
+/* Podkreślenie niżej, żeby nie zlewało się z „_” w adresie e-mail */
+a[href^="mailto:"] { text-underline-offset: 0.3em; }
+
 .sprite { position: absolute; width: 0; height: 0; }
 
 .i {
@@ -50,15 +53,6 @@ a:focus-visible, button:focus-visible {
 }
 
 .container { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
-
-.label {
-    font-size: 0.8rem;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--muted);
-    margin-bottom: 14px;
-}
 
 /* Przyciski */
 .btn {
@@ -153,148 +147,54 @@ a:focus-visible, button:focus-visible {
         linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
     background-size: 40px 40px;
     color: #c9ccd3;
-    padding: 140px 0 88px;
+    padding: 150px 0 96px;
 }
-
-.hero-grid {
-    display: grid;
-    grid-template-columns: 1.6fr 1fr;
-    gap: 64px;
-    align-items: end;
-}
-
-#hero .label { color: var(--yellow); }
 
 #hero h1 {
     color: #fff;
     font-size: clamp(2.4rem, 6vw, 4.2rem);
-    margin-bottom: 22px;
+    max-width: 14ch;
+    margin-bottom: 24px;
 }
 
 .hero-lead {
-    font-size: clamp(1.1rem, 2vw, 1.3rem);
-    max-width: 40ch;
-    margin-bottom: 34px;
+    font-size: clamp(1.1rem, 2vw, 1.25rem);
+    max-width: 60ch;
+    margin-bottom: 36px;
 }
 
 .actions { display: flex; flex-wrap: wrap; gap: 12px; }
-
-.facts { border-top: 3px solid var(--yellow); }
-
-.facts div {
-    display: flex;
-    align-items: baseline;
-    gap: 18px;
-    padding: 18px 0;
-    border-bottom: 1px solid rgba(255,255,255,0.12);
-}
-
-.facts dt {
-    min-width: 3.2em;
-    font-size: 2.2rem;
-    font-weight: 800;
-    color: #fff;
-    font-variant-numeric: tabular-nums;
-}
 
 /* Sekcje */
 .section { padding: 96px 0; }
 .section-alt { background: var(--paper-2); }
 
-.section-head { margin-bottom: 48px; }
-.section-head h2 { font-size: clamp(1.9rem, 4vw, 2.8rem); max-width: 20ch; }
+.section-title { font-size: clamp(1.9rem, 4vw, 2.8rem); max-width: 20ch; margin-bottom: 40px; }
 
-/* Usługi */
+/* Usługi: zwykła lista w dwóch kolumnach */
 .services {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
-    border-top: 1px solid var(--line);
-    border-left: 1px solid var(--line);
-}
-
-.service {
-    padding: 32px 28px 36px;
-    border-right: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
-    background: var(--paper);
-}
-
-.service-icon {
-    width: 40px;
-    height: 40px;
-    fill: none;
-    stroke: var(--ink);
-    stroke-width: 1.6;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    padding: 6px;
-    background: var(--yellow);
-    border-radius: var(--radius);
-    margin-bottom: 22px;
-}
-
-.service h3 { font-size: 1.2rem; margin-bottom: 8px; }
-.service p { font-size: 0.98rem; }
-
-.service-call {
-    background: var(--ink);
-    color: #c9ccd3;
-    text-decoration: none;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-}
-
-.service-call h3 { color: #fff; }
-
-.service-call-phone {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    margin-top: 16px;
-    font-size: 1.3rem;
-    font-weight: 800;
-    color: var(--yellow);
-}
-
-.service-call:hover .service-call-phone { text-decoration: underline; }
-
-/* Współpraca */
-.steps {
     list-style: none;
-    counter-reset: step;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 32px;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 64px;
 }
 
-.steps li {
-    counter-increment: step;
-    border-top: 3px solid var(--ink);
-    padding-top: 20px;
-}
+.services li { padding: 24px 0; border-top: 1px solid var(--line); }
+.services h3 { font-size: 1.2rem; margin-bottom: 6px; }
+.services a { color: var(--ink); font-weight: 600; }
 
-.steps li::before {
-    content: '0' counter(step);
-    display: block;
-    font-size: 2.6rem;
-    font-weight: 800;
-    color: var(--ink);
-    line-height: 1;
-    margin-bottom: 14px;
-}
+/* Automatyka przemysłowa */
+.section-dark { background: var(--ink); color: #c9ccd3; }
+.section-dark h2 { color: #fff; }
 
-.steps strong { display: block; color: var(--ink); font-size: 1.15rem; margin-bottom: 4px; }
-
-/* O firmie */
-.about {
+.industry, .about {
     display: grid;
     grid-template-columns: 1fr 1.3fr;
     gap: 64px;
 }
 
-.about .section-head { margin-bottom: 0; }
-.about-text p { font-size: 1.12rem; margin-bottom: 16px; }
+.industry .section-title, .about .section-title { margin-bottom: 0; }
+.industry-text p, .about-text p { font-size: 1.12rem; margin-bottom: 24px; }
 
 /* Galeria */
 .gallery {
@@ -315,23 +215,7 @@ a:focus-visible, button:focus-visible {
 .gallery figcaption { margin-top: 8px; font-weight: 600; color: var(--ink); }
 
 /* Obszar działania */
-.area-lead { margin-bottom: 18px; }
-
-.area {
-    list-style: none;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-}
-
-.area li {
-    padding: 8px 16px;
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    background: var(--paper);
-    font-weight: 600;
-    color: var(--ink);
-}
+.area-lead { font-size: 1.12rem; max-width: 60ch; }
 
 /* Kontakt */
 .cta { background: var(--yellow); padding: 72px 0; }
@@ -359,9 +243,6 @@ a:focus-visible, button:focus-visible {
 .cta-phone:hover, .cta-mail:hover { text-decoration: underline; }
 .cta-mail { color: var(--ink); font-weight: 600; }
 
-/* Podkreślenie niżej, żeby nie zlewało się z „_” w adresie e-mail */
-a[href^="mailto:"] { text-underline-offset: 0.3em; }
-
 footer { background: var(--ink); color: #9ca0aa; }
 
 .footer-bottom {
@@ -373,22 +254,22 @@ footer { background: var(--ink); color: #9ca0aa; }
     font-size: 0.9rem;
 }
 
-.footer-bottom strong { color: #fff; }
+.footer-bottom strong, .footer-bottom a { color: #fff; }
 
 /* Pasek „Zadzwoń” – tylko na telefonie */
 .call-bar { display: none; }
 
 @media (max-width: 860px) {
-    .hero-grid, .about, .cta-inner { grid-template-columns: 1fr; gap: 40px; }
+    .industry, .about, .cta-inner { grid-template-columns: 1fr; gap: 24px; }
     .cta-inner { gap: 16px; }
     .cta h2 { grid-row: auto; }
-    .steps { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 768px) {
     .section { padding: 64px 0; }
     #hero { padding: 108px 0 56px; }
     .actions .btn { flex: 1 1 100%; }
+    .services { grid-template-columns: 1fr; }
 
     .hamburger {
         display: flex;
@@ -458,51 +339,18 @@ footer { background: var(--ink); color: #9ca0aa; }
     body { padding-bottom: 80px; } /* miejsce na pasek „Zadzwoń” */
 }
 
+/* Polityka prywatności */
+.legal { padding-top: 120px; }
+.legal .container { max-width: 760px; }
+.legal h1 { font-size: clamp(2rem, 5vw, 2.8rem); margin-bottom: 8px; }
+.legal-date { color: var(--muted); }
+.legal h2 { font-size: 1.3rem; margin: 36px 0 12px; }
+.legal p, .legal li { margin-bottom: 12px; }
+.legal ul { padding-left: 20px; }
+.legal a { color: var(--ink); }
+
 /* Ograniczenie animacji dla osób z wrażliwością na ruch */
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     *, *::before, *::after { transition-duration: 0.01ms !important; }
 }
-
-/* Sekcja dla przemysłu */
-.section-dark { background: var(--ink); color: #c9ccd3; }
-.section-dark h2 { color: #fff; }
-.section-dark .label { color: var(--yellow); }
-
-.industry {
-    display: grid;
-    grid-template-columns: 1fr 1.3fr;
-    gap: 64px;
-}
-
-.industry .section-head { margin-bottom: 0; }
-.industry-text p { font-size: 1.12rem; margin-bottom: 24px; }
-
-.industry-list { list-style: none; margin-bottom: 32px; }
-
-.industry-list li {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    padding: 14px 0;
-    border-bottom: 1px solid rgba(255,255,255,0.12);
-    color: #fff;
-    font-weight: 600;
-}
-
-.industry-list .i { color: var(--yellow); width: 1.4em; height: 1.4em; }
-
-.footer-bottom a { color: #fff; }
-
-@media (max-width: 860px) {
-    .industry { grid-template-columns: 1fr; gap: 32px; }
-}
-
-/* Polityka prywatności */
-.legal { padding-top: 120px; }
-.legal .container { max-width: 760px; }
-.legal h1 { font-size: clamp(2rem, 5vw, 2.8rem); margin-bottom: 8px; }
-.legal h2 { font-size: 1.3rem; margin: 36px 0 12px; }
-.legal p, .legal li { margin-bottom: 12px; }
-.legal ul { padding-left: 20px; }
-.legal a { color: var(--ink); }
