@@ -12,16 +12,16 @@
     unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
 }
 
-/* Kolory: grafit + sygnałowy żółty (jak oznaczenia elektryczne), jasne tło dla czytelności */
+/* Kolory: granat + niebieski (biały tekst na niebieskim: kontrast 5.3:1), jasne tło dla czytelności */
 :root {
-    --ink: #16181d;
+    --ink: #0e1a2b;
     --text: #3a3f4a;
     --muted: #5b616d;
     --line: #e2e4e8;
     --paper: #ffffff;
     --paper-2: #f3f4f6;
-    --yellow: #ffc400;
-    --yellow-hover: #ffd54a;
+    --accent: #2269c9;
+    --accent-hover: #1d5bb0;
     --radius: 6px;
 }
 
@@ -46,7 +46,7 @@ h1, h2, h3 { font-family: 'Archivo', system-ui, sans-serif; font-stretch: 112%; 
 header, section, footer { scroll-margin-top: 68px; }
 
 a:focus-visible, button:focus-visible {
-    outline: 3px solid var(--yellow);
+    outline: 3px solid var(--accent);
     outline-offset: 3px;
 }
 
@@ -81,8 +81,8 @@ a[href^="mailto:"] { text-underline-offset: 0.3em; }
     transition: background-color 0.15s, border-color 0.15s;
 }
 
-.btn-yellow { background: var(--yellow); color: var(--ink); }
-.btn-yellow:hover { background: var(--yellow-hover); }
+.btn-accent { background: var(--accent); color: #fff; }
+.btn-accent:hover { background: var(--accent-hover); }
 .btn-lg { font-size: 1.2rem; padding: 18px 28px; }
 .btn-sm { padding: 9px 16px; }
 
@@ -108,6 +108,7 @@ a[href^="mailto:"] { text-underline-offset: 0.3em; }
 }
 
 .logo img { display: block; width: auto; height: 22px; }
+.logo { padding: 11px 0; }
 
 .logo {
     display: inline-flex;
@@ -138,7 +139,7 @@ a[href^="mailto:"] { text-underline-offset: 0.3em; }
 
 .nav-links a:not(.btn):hover {
     text-decoration: underline;
-    text-decoration-color: var(--yellow);
+    text-decoration-color: var(--accent);
     text-decoration-thickness: 3px;
     text-underline-offset: 6px;
 }
@@ -146,7 +147,7 @@ a[href^="mailto:"] { text-underline-offset: 0.3em; }
 /* Hero */
 #hero {
     background-color: var(--ink);
-    color: #c9ccd3;
+    color: #c4cddb;
     padding: 150px 0 96px;
 }
 
@@ -184,7 +185,7 @@ a[href^="mailto:"] { text-underline-offset: 0.3em; }
 .services a { color: var(--ink); font-weight: 600; }
 
 /* Automatyka przemysłowa */
-.section-dark { background: var(--ink); color: #c9ccd3; }
+.section-dark { background: var(--ink); color: #c4cddb; }
 .section-dark h2 { color: #fff; }
 
 .industry, .about {
@@ -222,7 +223,8 @@ a[href^="mailto:"] { text-underline-offset: 0.3em; }
 .area-lead { font-size: 1.12rem; max-width: 60ch; }
 
 /* Kontakt */
-.cta { background: var(--yellow); padding: 72px 0; }
+.cta { background: var(--accent); color: #fff; padding: 72px 0; }
+.cta h2 { color: #fff; }
 
 .cta-inner {
     display: grid;
@@ -239,15 +241,15 @@ a[href^="mailto:"] { text-underline-offset: 0.3em; }
     gap: 12px;
     font-size: clamp(1.8rem, 4vw, 2.8rem);
     font-weight: 800;
-    color: var(--ink);
+    color: #fff;
     text-decoration: none;
     font-variant-numeric: tabular-nums;
 }
 
 .cta-phone:hover, .cta-mail:hover { text-decoration: underline; }
-.cta-mail { color: var(--ink); font-weight: 600; }
+.cta-mail { display: inline-block; padding: 9px 0; color: #fff; font-weight: 600; }
 
-footer { background: var(--ink); color: #9ca0aa; }
+footer { background: var(--ink); color: #a9b4c4; }
 
 .footer-bottom {
     display: flex;
@@ -282,7 +284,7 @@ footer { background: var(--ink); color: #9ca0aa; }
         background: none;
         border: none;
         cursor: pointer;
-        padding: 8px;
+        padding: 14px 10px; /* pole dotyku co najmniej 44 px */
         z-index: 1001;
     }
 
@@ -311,7 +313,8 @@ footer { background: var(--ink); color: #9ca0aa; }
     }
 
     .nav-links.active { right: 0; visibility: visible; }
-    .nav-links a:not(.btn) { font-size: 1.3rem; }
+    .nav-links a:not(.btn) { display: block; padding: 8px 0; font-size: 1.3rem; }
+    .nav-links { gap: 8px; }
 
     .hamburger.active .bar:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
     .hamburger.active .bar:nth-child(2) { opacity: 0; }
@@ -330,8 +333,8 @@ footer { background: var(--ink); color: #9ca0aa; }
         padding: 15px;
         font-size: 1.15rem;
         font-weight: 800;
-        color: var(--ink);
-        background: var(--yellow);
+        color: #fff;
+        background: var(--accent);
         border-radius: var(--radius);
         text-decoration: none;
         box-shadow: 0 6px 20px rgba(0,0,0,0.25);
@@ -362,3 +365,5 @@ footer { background: var(--ink); color: #9ca0aa; }
 .faq { max-width: 760px; }
 .faq h3 { margin: 28px 0 6px; font-size: 1.1rem; color: var(--ink); }
 .faq p { margin: 0; }
+
+.cta a:focus-visible { outline-color: #fff; }
