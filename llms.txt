@@ -1,6 +1,6 @@
 # PHU KARDOM – elektryka, teletechnika, automatyka – Dąbrowa Tarnowska
 
-> PHU KARDOM to firma elektryczna z Dąbrowy Tarnowskiej (województwo małopolskie), działająca od 2009 roku. Wykonuje instalacje elektryczne, oświetlenie, domofony i wideodomofony, monitoring CCTV, systemy alarmowe, automatykę bram i budynków, anteny satelitarne i DVB-T2 oraz sieci LAN – dla domów i firm. Zajmuje się też automatyką przemysłową i robotyką w dużych zakładach produkcyjnych i firmach korporacyjnych, w Polsce i za granicą. Działa w Dąbrowie Tarnowskiej i okolicach, realizuje też zlecenia w Krakowie i Warszawie.
+> PHU KARDOM to firma elektryczna z Dąbrowy Tarnowskiej (województwo małopolskie), działająca od 2009 roku. Wykonuje instalacje elektryczne, oświetlenie, domofony i wideodomofony, monitoring CCTV, systemy alarmowe, automatykę bram i budynków, anteny satelitarne i DVB-T2 oraz sieci LAN – dla domów i firm. Zajmuje się też automatyką przemysłową i robotyką w dużych zakładach produkcyjnych i firmach korporacyjnych, w Polsce i za granicą. Działa w Dąbrowie Tarnowskiej i okolicach.
 
 ## Kontakt
 
@@ -25,6 +25,4 @@
 ## Obszar działania
 
 - Dąbrowa Tarnowska i okolice
-- Kraków
-- Warszawa
 - Automatyka przemysłowa: Polska i zagranica
