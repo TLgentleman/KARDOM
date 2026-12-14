@@ -18,7 +18,7 @@
 - [Monitoring CCTV](https://kardom.pl/#monitoring): kamery IP z podglądem online
 - [Systemy alarmowe](https://kardom.pl/#alarmy): systemy SSWiN
 - [Automatyka bram i budynków](https://kardom.pl/#automatyka): automatyka bram, inteligentne domy, sterowanie w budynkach
-- [Automatyka przemysłowa i robotyka](https://kardom.pl/#przemysl): automatyka linii produkcyjnych, roboty przemysłowe, instalacje elektryczne maszyn, serwis – w Polsce i za granicą
+- [Automatyka przemysłowa i robotyka](https://kardom.pl/#przemysl): automatyka linii produkcyjnych, roboty przemysłowe, instalacje elektryczne maszyn, serwis – w Polsce i za granicą (wersja angielska: https://kardom.pl/en/)
 - [Anteny satelitarne i DVB-T2](https://kardom.pl/#anteny): montaż i ustawianie
 - [Sieci LAN i IT](https://kardom.pl/#sieci): okablowanie RJ45, szafy RACK, konfiguracja
 

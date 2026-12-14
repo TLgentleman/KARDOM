@@ -195,6 +195,10 @@ a[href^="mailto:"] { text-underline-offset: 0.3em; }
 
 .industry .section-title, .about .section-title { margin-bottom: 0; }
 .industry-text p, .about-text p { font-size: 1.12rem; margin-bottom: 24px; }
+.industry-text .lang-link { margin: 20px 0 0; font-size: 1rem; }
+.lang-link a { color: #fff; }
+
+.nav-lang { color: var(--ink); font-weight: 600; }
 
 /* Galeria */
 .gallery {
