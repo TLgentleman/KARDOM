@@ -1,3 +1,17 @@
+/* Archivo (SIL OFL), szeroki krój jak w logo KARDOM; pliki lokalnie, bez Google Fonts */
+@font-face {
+    font-family: 'Archivo';
+    src: url('fonts/archivo-latin-wdth-normal.woff2') format('woff2-variations');
+    font-weight: 100 900; font-stretch: 62% 125%; font-display: swap;
+    unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+    font-family: 'Archivo';
+    src: url('fonts/archivo-latin-ext-wdth-normal.woff2') format('woff2-variations');
+    font-weight: 100 900; font-stretch: 62% 125%; font-display: swap;
+    unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
 /* Kolory: grafit + sygnałowy żółty (jak oznaczenia elektryczne), jasne tło dla czytelności */
 :root {
     --ink: #16181d;
@@ -26,7 +40,7 @@ body {
     font-size: 1.0625rem;
 }
 
-h1, h2, h3 { color: var(--ink); line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance; }
+h1, h2, h3 { font-family: 'Archivo', system-ui, sans-serif; font-stretch: 112%; color: var(--ink); line-height: 1.15; letter-spacing: -0.01em; text-wrap: balance; }
 
 /* Stały pasek nawigacji nie zasłania tytułu sekcji po kliknięciu w link */
 header, section, footer { scroll-margin-top: 68px; }
@@ -132,11 +146,6 @@ a[href^="mailto:"] { text-underline-offset: 0.3em; }
 /* Hero */
 #hero {
     background-color: var(--ink);
-    /* delikatna siatka jak na rysunku technicznym */
-    background-image:
-        linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
-    background-size: 40px 40px;
     color: #c9ccd3;
     padding: 150px 0 96px;
 }
