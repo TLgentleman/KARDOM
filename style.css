@@ -181,7 +181,7 @@ a[href^="mailto:"] { text-underline-offset: 0.3em; }
 }
 
 .services li { padding: 24px 0; border-top: 1px solid var(--line); }
-.services h3 { font-size: 1.2rem; margin-bottom: 6px; }
+.services h3 { font-size: 1.35rem; margin-bottom: 4px; }
 .services a { color: var(--ink); font-weight: 600; }
 
 /* Automatyka przemysłowa */
