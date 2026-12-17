@@ -15,11 +15,14 @@
 /* Kolory: granat + niebieski (biały tekst na niebieskim: kontrast 5.3:1), jasne tło dla czytelności */
 :root {
     --ink: #0e1a2b;
-    --text: #3a3f4a;
-    --muted: #5b616d;
-    --line: #e2e4e8;
+    --text: #3a414a;
+    --muted: #575f6b;
+    --line: #e2e5e9;
     --paper: #ffffff;
-    --paper-2: #f3f4f6;
+    --paper-2: #f3f5f6;
+    --on-dark: #c3cdda;
+    --on-dark-muted: #aab5c5;
+    --shadow: 14 26 43; /* odcień granatu w cieniach */
     --accent: #2269c9;
     --accent-hover: #1d5bb0;
     --radius: 6px;
@@ -79,15 +82,16 @@ a[href^="mailto:"] { text-underline-offset: 0.3em; }
     font-weight: 700;
     text-decoration: none;
     transition: background-color 0.15s, border-color 0.15s;
+    white-space: nowrap; /* tekst przycisku zawsze w jednej linii */
 }
 
-.btn-accent { background: var(--accent); color: #fff; }
+.btn-accent { background: var(--accent); color: var(--paper); }
 .btn-accent:hover { background: var(--accent-hover); }
 .btn-lg { font-size: 1.2rem; padding: 18px 28px; }
 .btn-sm { padding: 9px 16px; }
 
-.btn-ghost { color: #fff; border: 1.5px solid rgba(255,255,255,0.3); }
-.btn-ghost:hover { border-color: #fff; }
+.btn-ghost { color: var(--paper); border: 1.5px solid rgba(255,255,255,0.3); }
+.btn-ghost:hover { border-color: var(--paper); }
 
 /* Nawigacja */
 #navbar {
@@ -147,12 +151,12 @@ a[href^="mailto:"] { text-underline-offset: 0.3em; }
 /* Hero */
 #hero {
     background-color: var(--ink);
-    color: #c4cddb;
+    color: var(--on-dark);
     padding: 150px 0 96px;
 }
 
 #hero h1 {
-    color: #fff;
+    color: var(--paper);
     font-size: clamp(2.4rem, 6vw, 4.2rem);
     max-width: 14ch;
     margin-bottom: 24px;
@@ -185,19 +189,19 @@ a[href^="mailto:"] { text-underline-offset: 0.3em; }
 .services a { color: var(--ink); font-weight: 600; }
 
 /* Automatyka przemysłowa */
-.section-dark { background: var(--ink); color: #c4cddb; }
-.section-dark h2 { color: #fff; }
+.section-dark { background: var(--ink); color: var(--on-dark); }
+.section-dark h2 { color: var(--paper); }
 
 .industry, .about {
     display: grid;
-    grid-template-columns: 1fr 1.3fr;
-    gap: 64px;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 64px; /* te same kolumny co lista usług: jedna linia wyrównania */
 }
 
 .industry .section-title, .about .section-title { margin-bottom: 0; }
 .industry-text p, .about-text p { font-size: 1.12rem; margin-bottom: 24px; }
 .industry-text .lang-link { margin: 20px 0 0; font-size: 1rem; }
-.lang-link a { color: #fff; }
+.lang-link a { color: var(--paper); }
 
 .nav-lang { color: var(--ink); font-weight: 600; }
 
@@ -223,13 +227,13 @@ a[href^="mailto:"] { text-underline-offset: 0.3em; }
 .area-lead { font-size: 1.12rem; max-width: 60ch; }
 
 /* Kontakt */
-.cta { background: var(--accent); color: #fff; padding: 72px 0; }
-.cta h2 { color: #fff; }
+.cta { background: var(--accent); color: var(--paper); padding: 72px 0; }
+.cta h2 { color: var(--paper); }
 
 .cta-inner {
     display: grid;
-    grid-template-columns: 1fr auto;
-    gap: 8px 40px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px 64px;
     align-items: center;
 }
 
@@ -241,32 +245,31 @@ a[href^="mailto:"] { text-underline-offset: 0.3em; }
     gap: 12px;
     font-size: clamp(1.8rem, 4vw, 2.8rem);
     font-weight: 800;
-    color: #fff;
+    color: var(--paper);
     text-decoration: none;
     font-variant-numeric: tabular-nums;
 }
 
 .cta-phone:hover, .cta-mail:hover { text-decoration: underline; }
-.cta-mail { display: inline-block; padding: 9px 0; color: #fff; font-weight: 600; }
+.cta-mail { display: inline-block; padding: 9px 0; color: var(--paper); font-weight: 600; }
 
-footer { background: var(--ink); color: #a9b4c4; }
+footer { background: var(--ink); color: var(--on-dark-muted); }
 
 .footer-bottom {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 8px 24px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px 64px;
     padding: 28px 24px;
     font-size: 0.9rem;
 }
 
-.footer-bottom strong, .footer-bottom a { color: #fff; }
+.footer-bottom strong, .footer-bottom a { color: var(--paper); }
 
 /* Pasek „Zadzwoń” – tylko na telefonie */
 .call-bar { display: none; }
 
 @media (max-width: 860px) {
-    .industry, .about, .cta-inner { grid-template-columns: 1fr; gap: 24px; }
+    .industry, .about, .cta-inner, .footer-bottom { grid-template-columns: 1fr; gap: 24px; }
     .cta-inner { gap: 16px; }
     .cta h2 { grid-row: auto; }
 }
@@ -301,6 +304,7 @@ footer { background: var(--ink); color: #a9b4c4; }
         right: -100%;
         width: 78%;
         height: 100vh;
+        height: 100svh;
         padding: 0 32px;
         background: var(--paper);
         flex-direction: column;
@@ -308,7 +312,7 @@ footer { background: var(--ink); color: #a9b4c4; }
         justify-content: center;
         gap: 24px;
         transition: right 0.35s ease-in-out, visibility 0.35s;
-        box-shadow: -10px 0 30px rgba(0,0,0,0.15);
+        box-shadow: -10px 0 30px rgb(var(--shadow) / 0.18);
         visibility: hidden; /* zamknięte menu nie łapie fokusu z klawiatury */
     }
 
@@ -333,11 +337,11 @@ footer { background: var(--ink); color: #a9b4c4; }
         padding: 15px;
         font-size: 1.15rem;
         font-weight: 800;
-        color: #fff;
+        color: var(--paper);
         background: var(--accent);
         border-radius: var(--radius);
         text-decoration: none;
-        box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+        box-shadow: 0 6px 20px rgb(var(--shadow) / 0.3);
         transition: transform 0.3s, visibility 0.3s;
     }
 
@@ -362,13 +366,20 @@ footer { background: var(--ink); color: #a9b4c4; }
     *, *::before, *::after { transition-duration: 0.01ms !important; }
 }
 
-.faq { max-width: 760px; }
+.faq h3, .faq p { max-width: 70ch; }
 .faq h3 { margin: 28px 0 6px; font-size: 1.1rem; color: var(--ink); }
 .faq p { margin: 0; }
 
-.cta a:focus-visible { outline-color: #fff; }
+.cta a:focus-visible { outline-color: var(--paper); }
 
 .hours { margin-top: 16px; font-size: 0.95rem; }
 .cta .hours { margin-top: 0; }
 .rating { font-size: 0.95rem; }
-.rating a, .cta .hours a { display: inline-block; padding: 12px 0; color: #fff; font-weight: 600; }
+.rating a, .cta .hours a { display: inline-block; padding: 12px 0; color: var(--paper); font-weight: 600; }
+
+.hero-lead strong { color: var(--paper); font-weight: 600; }
+::selection { background: var(--accent); color: var(--paper); }
+
+@media (max-width: 380px) {
+    .btn-lg { font-size: 1.05rem; padding: 16px 18px; }
+}
