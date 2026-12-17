@@ -233,7 +233,7 @@ a[href^="mailto:"] { text-underline-offset: 0.3em; }
     align-items: center;
 }
 
-.cta h2 { font-size: clamp(1.7rem, 3.5vw, 2.6rem); max-width: 18ch; grid-row: span 2; }
+.cta h2 { font-size: clamp(1.7rem, 3.5vw, 2.6rem); max-width: 18ch; grid-row: span 3; }
 
 .cta-phone {
     display: inline-flex;
@@ -367,3 +367,6 @@ footer { background: var(--ink); color: #a9b4c4; }
 .faq p { margin: 0; }
 
 .cta a:focus-visible { outline-color: #fff; }
+
+.hours { margin-top: 16px; font-size: 0.95rem; }
+.cta .hours { margin-top: 0; }
